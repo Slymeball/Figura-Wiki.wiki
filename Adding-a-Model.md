@@ -1,6 +1,6 @@
 > [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [Adding a Script ⏭️](TEMPLATE)
 
-> 🔢 **Series**
+> 🔢 **Series**  
 > This page is in a series with others. Please make sure you do the steps listed below.
 > 
 > - Install the Figura mod.
