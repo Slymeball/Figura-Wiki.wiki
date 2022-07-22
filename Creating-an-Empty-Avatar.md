@@ -1,3 +1,8 @@
+> ~~First in Series~~ // [Adding a Model ⏭️](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model)
+
+> 🔢 **Series**  
+> This page is the first in a series with others.
+
 ## Installing Figura
 
 If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. If you use a custom launcher like MultiMC or PolyMC, use [this tutorial](https://fabricmc.net/wiki/player:tutorials:install_multimc:windows).
@@ -37,3 +42,5 @@ Now, check your Figura menu by entering a world or server, pausing the game, and
 ![A picture of a cursor hovering over the Figura menu's button in Minecraft.](https://u.cubeupload.com/Letters_7/Screenshotfrom202207.png)
 
 Now you should be able to find your avatar in the avatar picker.
+
+> ~~First in Series~~ // [Adding a Model ⏭️](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model)
