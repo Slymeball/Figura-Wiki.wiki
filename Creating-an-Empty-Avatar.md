@@ -30,8 +30,7 @@ Go into this folder and create a new text file. Rename it to `avatar.json` and m
 {
 	"name":"Name of Avatar",
 	"authors":["Your Name"],
-	"color":"#123456",
-    "version":"pre-6"
+	"color":"#123456"
 }
 ```
 
