@@ -8,6 +8,6 @@
 - [Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar)
 - [Adding a Model](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model)
 
-# [Frequently Asked Questions](https://github.com/Slymeball/figura-wiki/wiki/FAQ---Full)
+# [Frequently Asked Questions](https://github.com/Slymeball/figura-wiki/wiki/FAQ-(Full))
 
 - Individual pages are coming soon!
