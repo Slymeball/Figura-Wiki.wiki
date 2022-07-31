@@ -1,4 +1,4 @@
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [Adding a Script ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](TEMPLATE)
 
 > 🔢 **Series**  
 > This page is in a series with others. Please make sure you do the steps listed below.
@@ -8,7 +8,11 @@
 
 Now that you've created an empty Figura avatar, you may be wondering "what do I do with this?" The first step is adding your own custom model, whether it's an addition to the vanilla model or a whole new one.
 
+## Installing Blockbench
+
 Figura uses the Blockbench program for creating models for your avatar. To get Blockbench, go to their downloads at <https://www.blockbench.net/downloads> or use their web version at <https://web.blockbench.net/>
+
+## Starting your Model
 
 Now that you have Blockbench, create a new model using the Minecraft Skin option. Select your skin type ("Steve" or "Alex"), make sure that "Pose" is turned off, and press the "Confirm" button. You will be dropped into a 3D modeling screen with a default player model.
 
@@ -18,6 +22,6 @@ If you do not know how to use Blockbench, there is a tutorial on how to use it o
 
 Now that you have your model, save it in the same folder as your `avatar.json`. Check back in-game and see if you now have the model applied to yourself.
 
-If you see that your vanilla skin is phasing in and out with your avatar, do not worry. This is because the vanilla model was never disabled. Please check [this FAQ page](TEMPLATE) for more information.
+If you see that your vanilla skin is phasing in and out with your avatar, do not worry. This is because the vanilla model was never disabled. Please check [this FAQ page](https://github.com/Slymeball/figura-wiki/wiki/FAQ-(Full)#how-do-i-hide-the-player-model) for more information.
 
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [Adding a Script ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](TEMPLATE)
