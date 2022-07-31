@@ -42,11 +42,11 @@ a = true -- Boolean (True/False)
 b = 3 -- Integer (Whole Number)
 c = 27.63 -- Float (Fractioned Number)
 d = "Hello, World!" -- String (Text)
-e = [true,10,"idhr CV 3ic6ebenz;#83;£8;#?"] -- Array (Unorganized List)
+e = {true,10,"idhr CV 3ic6ebenz;#83;£8;#?"} -- Array (Unorganized List)
 
 f = {
-    [1] = false
-    [true] = "Cheeseburger"
+    [1] = false,
+    [true] = "Cheeseburger",
     ["foo"] = 7
 } -- Object (Organized List)
 ```
@@ -88,8 +88,8 @@ function increaseNumber(v)
     if v <= 10 then 
         v = v + 3
 
-    -- To have another check after one fails, you can do an "else if" statement. It will not check if the first conditional succeeds.
-    else if v ~= 17 then
+    -- To have another check after one fails, you can do an "elseif" statement. It will not check if the first conditional succeeds.
+    elseif v ~= 17 then
         v = v + 1
 
     -- If you do not have a condition to check for, you can just type "else".
@@ -127,5 +127,7 @@ increaseNumber(13)
 ```
 
 That's it for the basics! I hope you learned something useful from that.
+
+###### Big thanks to GrandpaScout for noticing some flaws and then being an asshole about it. Very helpful, next time please DM me.
 
 > [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](THENEXTPAGELINK)
