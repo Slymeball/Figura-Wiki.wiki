@@ -1,11 +1,11 @@
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](THENEXTPAGELINK)
 
 > 🔢 **Series**  
 > This page is in a series with others. Please make sure you do the steps listed below.
 > 
 > - Install the Figura mod.
 > - Create an empty avatar.
-> - Download Blockbench
+> - Download Blockbench.
 > - Add a model to your avatar.
 
 The last great thing every avatar should have is a script. Figura uses the Lua programming language to script things that should happen in your avatar, ranging from animations to nameplate modification to a wheel that makes player-controlled function calling much easier.
@@ -128,4 +128,4 @@ increaseNumber(13)
 
 That's it for the basics! I hope you learned something useful from that.
 
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](THENEXTPAGELINK)
