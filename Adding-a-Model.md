@@ -1,4 +1,4 @@
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](https://github.com/Slymeball/figura-wiki/wiki/The-Basics-of-Scripting)
 
 > 🔢 **Series**  
 > This page is in a series with others. Please make sure you do the steps listed below.
@@ -24,4 +24,4 @@ Now that you have your model, save it in the same folder as your `avatar.json`. 
 
 If you see that your vanilla skin is phasing in and out with your avatar, do not worry. This is because the vanilla model was never disabled. Please check [this FAQ page](https://github.com/Slymeball/figura-wiki/wiki/FAQ-(Full)#how-do-i-hide-the-player-model) for more information.
 
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](TEMPLATE)
+> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Creating-an-Empty-Avatar) // [The Basics of Scripting ⏭️](https://github.com/Slymeball/figura-wiki/wiki/The-Basics-of-Scripting)
