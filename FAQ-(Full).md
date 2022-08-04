@@ -54,7 +54,7 @@ vanilla_model.HELD_ITEMS:setVisible(false) -- Held Items
 
 If you would like even more control, check the list of vanilla model objects by typing `/figura run printTable(vanilla_model)` into Minecraft. This way, you can see every cube and part that makes up the default model and you can insert it into your script.
 
-### Where can I find official documentation for Figura's scripting?
+### Where can I find documentation for Figura's scripting?
 
 Figura actually provides a documentation command in-game! Just type `/figura docs` and let auto-completion help you find your code inquiries.
 
