@@ -13,11 +13,15 @@ If you would like to make sure that you never miss an update to Figura, you can 
 
 ### Where can I find avatars to download and use?
 
-To find pre-release specific avatars, you can click on the [🧪丨rewrite-avatars](https://discord.com/channels/805969743466332191/976527692549726258) channel in the [Discord server](https://discord.gg/ekHGHcH8Af) and browse the avatars shown in there.
+To find pre-release specific avatars, you can click on the [#:test_tube:丨rewrite-avatars](https://discord.com/channels/805969743466332191/976527692549726258) channel in the [Discord server](https://discord.gg/ekHGHcH8Af) and browse the avatars shown in there.
 
 Some creators would like for their creations to be visible but not downloadable. For instance, it may be a commission work and the commissioner wishes for their product to be private, or the avatar may be of an OC which the creator would not like to share the download of. This is okay and allowed. Try looking for one that supplies a ZIP file with the showcase.
 
 A better way of finding Figura avatars is coming soon to the rewrite. This involves an avatar browser that can be accessed in-game.
+
+### Why isn't Optifine/Optifabric not working?
+
+Figura ***does not*** support Optifine due to its closed-source nature and overall uncompatable rendering engine. Instead, [try some alternatives](https://lambdaurora.dev/optifine_alternatives/).
 
 ## Modeling Questions
 
@@ -54,7 +58,7 @@ vanilla_model.HELD_ITEMS:setVisible(false) -- Held Items
 
 If you would like even more control, check the list of vanilla model objects by typing `/figura run printTable(vanilla_model)` into Minecraft. This way, you can see every cube and part that makes up the default model and you can insert it into your script.
 
-### Where can I find documentation for Figura's scripting?
+### Where can I find official documentation for Figura's scripting?
 
 Figura actually provides a documentation command in-game! Just type `/figura docs` and let auto-completion help you find your code inquiries.
 
@@ -66,6 +70,6 @@ A community member with the name applejuice has an online webpage that delivers 
 
 ### How can I get support?
 
-You can ask a question at any time through the [Rewrite Hellp Thread](https://discord.com/channels/805969743466332191/975526845397237810) (yes it is spelt correctly) in the [Discord server](https://discord.gg/ekHGHcH8Af). People are usually on stand-by and can help you with any issue you have.
+You can ask a question at any time through the [#:grey_question:丨figura-hellp Forum](https://discord.com/channels/805969743466332191/1019675294237466734) (yes, it is spelt hellp) in the [Discord server](https://discord.gg/ekHGHcH8Af). People are usually on stand-by and can help you with any issue you have.
 
 Alternatively, you can request an avatar, script, model, or texture using the [#💌丨avatar-requests](https://discord.com/channels/805969743466332191/880450932247261215) channel. People fill requests out of their own free time and will, so please do not rush them and please be grateful of their work. 
