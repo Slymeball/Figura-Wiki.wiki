@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/Slymeball/figura-wiki/wiki)
 - [Links](https://github.com/Slymeball/figura-wiki/wiki/Official-and-Unofficial-Links)
+- [Frequently Asked Questions](https://github.com/Slymeball/figura-wiki/wiki/Frequently-Asked-Questions)
 
 # Creating An Avatar
 
