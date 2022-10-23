@@ -1,7 +1,7 @@
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](THENEXTPAGELINK)
+> [⏮️ Adding a Model](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // ~~Last in Series~~
 
 > 🔢 **Series**  
-> This page is in a series with others. Please make sure you do the steps listed below.
+> This page is in a series with others. Before starting, please make sure you...
 > 
 > - Install the Figura mod.
 > - Create an empty avatar.
@@ -12,7 +12,7 @@ The last great thing every avatar should have is a script. Figura uses the Lua p
 
 ## Installing Visual Studio Code
 
-To program in Lua, you must have any plain text editor, but I recommend something like Visual Studio Code. To get Visual Studio Code (or as it will be referred to, VSC), go to their downloads page at <https://code.visualstudio.com/Download> VSC, unlike the Visual Studio made for .NET programming, is completely free and **is based** on open source technologies. If you do not want to or cannot install VSC, you can access it online at <https://vscode.dev>.
+To program in Lua, you must have any plain text editor, but I recommend something like Visual Studio Code. To get Visual Studio Code (or as it will be referred to, VSC), go to their downloads page at <https://code.visualstudio.com/Download>. VSC, unlike the Visual Studio made for .NET programming, is monetarily free and **is based** on open source technologies. If you do not want to or cannot install VSC, you can access it online at <https://vscode.dev>.
 
 ## Getting Extensions
 
@@ -130,4 +130,4 @@ That's it for the basics! I hope you learned something useful from that.
 
 ###### Big thanks to GrandpaScout for noticing some flaws and then being an asshole about it. Very helpful, next time please DM me.
 
-> [⏮️ Making an Empty Avatar](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // [COMING SOON! ⏭️](THENEXTPAGELINK)
+> [⏮️ Adding a Model](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // ~~Last in Series~~
