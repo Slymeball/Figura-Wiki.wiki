@@ -14,3 +14,6 @@
 
 - [Your Profile [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
 - [Avatar Browser [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
+- [The Wardrobe [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
+- [Trust Menu [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
+- [Options [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
