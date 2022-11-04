@@ -3,7 +3,7 @@ The wardrobe is where Figura users will select which avatar they want to be seen
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/panel/wardrobe.png?raw=true)
 
 ## Red - Open `avatars` folder
-This button only has one function, and it is to open the `.minecraft/figura/avatars` folder using your default file browser.
+Opens the `.minecraft/figura/avatars` folder using your default file browser.
 
 ## Orange - Avatar Selection
 Shows a list of all selectable avatars and allows you to select an avatar from the list. Doing so ***will not*** automatically upload it to the backend.
