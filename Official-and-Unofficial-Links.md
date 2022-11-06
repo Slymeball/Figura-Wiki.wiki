@@ -1,15 +1,12 @@
 ## Mod Pages
 
-> :information_source: **Information**  
-> As the rewrite is still in release candidate form, you cannot find rewrite JARs on Curseforge or Modrinth. Please check the [releases page](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases) on [their GitHub repository](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite) for versions of the rewrite.
-
-- CurseForge: <https://curseforge.com/minecraft/mc-mods/figura>
-- Modrinth: <https://modrinth.com/mod/figura>
+- CurseForge: <https://curseforge.com/minecraft/mc-mods/figura/files/all>
+- Modrinth: <https://modrinth.com/mod/figura/versions>
 
 ## Official Links
 
 - Community Discord: <https://discord.gg/ekHGHcH8Af>
-- Figura Rewrite: <https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite>
+- GitHub Repository: <https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite>
 - Reddit: <https://www.reddit.com/r/Figura>
 
 ## Unofficial Links
