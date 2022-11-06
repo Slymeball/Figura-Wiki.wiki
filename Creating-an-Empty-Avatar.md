@@ -24,13 +24,15 @@ Before continuing, please make sure that your file extensions are turned on. Fil
 | Explorer (Windows 10) | Click "View" in Explorer's ribbon and then check the box "File name extensions" ![Click "View" in Explorer's ribbon and then check the box "Show File Extensions"](https://cdn.discordapp.com/attachments/808155531389698079/866441704693563413/100190d1473193093-hide-show-file-name-extensions-windows-10-a-file_name_extensions-file_explorer.png?size=4096)
 | Explorer (Windows 11) | Click "View" in the top bar, navigate to "Show" in the context menu, and check "File Name Extensions" ![Click "View" in the top bar, navigate to "Show" in the context menu, and check "File Name Extensions"](https://cdn.discordapp.com/attachments/808155531389698079/890560150518259722/unknown.png?size=4096)
 
-Go into this folder and create a new text file. Rename it to `avatar.json` and make sure that there is no `.txt` file extension. This file can be completely empty but can contain metadata for name, author, mark color, and version. If you would like to include this metadata, copy the code below and paste it into your `avatar.json`.
+Go into this folder and create a new text file. Rename it to `avatar.json` and make sure that there is no `.txt` file extension. This file can be completely empty but can contain metadata for name, author, mark color, Figura version, and script order. If you would like to include this metadata, copy the code below and paste it into your `avatar.json`.
 
 ```json
 {
 	"name":"Name of Avatar",
 	"authors":["Your Name"],
-	"color":"#123456"
+	"color":"#123456",
+	"version":"0.1.0",
+	"autoScripts":["ScriptName"]
 }
 ```
 
