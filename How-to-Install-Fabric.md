@@ -1,11 +1,11 @@
 ## Table of Contents
 
-- [Minecraft Launcher](#minecraft-launcher)
-- [MultiMC](#multimc)
+- [Minecraft Launcher](#minecraft-launcher-)
+- [MultiMC](#multimc-)
 - [Prism Launcher / ~~PolyMC~~](#prism-launcher---polymc-)
-- [GDLauncher](#gdlauncher)
-- [ATLauncher](#atlauncher)
-- [CurseForge](#curseforge)
+- [GDLauncher](#gdlauncher-)
+- [ATLauncher](#atlauncher-)
+- [CurseForge](#curseforge-)
 
 ## Minecraft Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://minecraft.net/en-us/download)
 
