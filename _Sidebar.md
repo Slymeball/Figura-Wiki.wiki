@@ -3,6 +3,7 @@
 - [Home](https://github.com/Slymeball/figura-wiki/wiki)
 - [Links](https://github.com/Slymeball/figura-wiki/wiki/Official-and-Unofficial-Links)
 - [Frequently Asked Questions](https://github.com/Slymeball/figura-wiki/wiki/Frequently-Asked-Questions)
+- [How to Install Fabric](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric)
 
 # Creating An Avatar
 
