@@ -16,7 +16,7 @@ If you do not already have a Fabric install available, make sure to get one from
 
 ## Installing Figura
 
-As of right now, the rewrite of Figura is unavailable on CurseForge and Modrinth, meaning that you will have to download it from the [Discord](https://discord.gg/ekHGHcH8Af). Go to the [#🎇丨releases](https://discord.com/channels/805969743466332191/959863825581101116) channel and download the latest prerelease.
+Turns out, it's been on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/figura/files/all) and [Modrinth](https://modrinth.com/mod/figura/versions) the whole time. You can also find it in the [Discord server](https://discord.gg/ekHGHcH8Af) and [GitHub Releases](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases).
 
 Figura requires the presence of [the Fabric API](https://modrinth.com/mod/fabric-api) to launch. If it is not installed, Fabric will display a warning and not launch the game.
 
