@@ -14,7 +14,7 @@ Filters the player list below.
 From this, you can pick any player online (or offline) and move them up or down the trust list.
 
 ## Yellow - Avatar Preview
-Shows the currently selected player's avatar or a question mark if an offline player or group is selected.
+Shows the currently selected player's avatar or a question mark if an offline player or group is selected. Middle clicking resets the pan and rotation of the preview.
 
 ## Green - Trust Slider
 Selects the trust level for the selected player. In later versions of 0.1.0, you can also move players by holding a click on their left-side card.
@@ -26,7 +26,7 @@ Clears the cache of all avatars and gets all avatars from the backend again.
 Allows the player to edit the specific limits on each player or group. See below for more information.
 
 ## Unpictured - Context Menu
-Allows you to copy the name or UUID of a player, refresh, or \<ADD>. Right click a card to access.
+Allows you to copy the name or UUID of a player, refresh, or change their trust. Right click a card to access.
 
 # Permission Menu
 
