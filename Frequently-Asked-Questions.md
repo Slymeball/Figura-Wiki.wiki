@@ -7,7 +7,7 @@
 
 ### Where can I download Figura?
 
-Turns out, it's been on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/figura/files/all) and [Modrinth](https://modrinth.com/mod/figura/versions) the whole time. Youn can also find it in the [Discord server](https://discord.gg/ekHGHcH8Af) and [GitHub Releases](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases).
+Turns out, it's been on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/figura/files/all) and [Modrinth](https://modrinth.com/mod/figura/versions) the whole time. You can also find it in the [Discord server](https://discord.gg/ekHGHcH8Af) and [GitHub Releases](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases).
 
 ### Where can I find avatars to download and use?
 
