@@ -7,12 +7,12 @@
 
 If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following links for more information.
 
-- [Minecraft Launcher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#minecraft-launcher)
-- [MultiMC](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#multimc)
-- [Prism Launcher / PolyMC](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#prism-launcher---polymc)
-- [GDLauncher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#gdlauncher)
-- [ATLauncher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#atlauncher)
-- [CurseForge](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#curseforge)
+- [Minecraft Launcher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#minecraft-launcher-)
+- [MultiMC](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#multimc-)
+- [Prism Launcher / ~~PolyMC~~](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#prism-launcher---polymc-)
+- [GDLauncher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#gdlauncher-)
+- [ATLauncher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#atlauncher-)
+- [CurseForge](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#curseforge-)
 
 ## Installing Figura
 
