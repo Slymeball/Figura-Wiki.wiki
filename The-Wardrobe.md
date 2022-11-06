@@ -36,7 +36,7 @@ Displays information about the avatar, including...
 - Avatar Name: The folder containing the avatar's name or the `name` tag in the `avatar.json`.
 - Author: The creator(s) of the avatar as specified within the `author`/`authors` tag in the `avatar.json`.
 - Size: The storage used to make the avatar.
-- Complexity: The amount of vertices used to make the model. Each cube is 6 complexity.
+- Complexity: The amount of faces used to make the model. Each cube is 6 complexity.
 
 ## Pink - Figura Version
 Displays the Figura and Minecraft version the client is running.
