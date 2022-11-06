@@ -3,9 +3,13 @@
 > 🔢 **Series**  
 > This page is the first in a series with others.
 
-## Installing Figura
+## Installing Fabric Mod Loader
 
-If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. If you use a custom launcher like MultiMC or PolyMC, use [this tutorial](https://fabricmc.net/wiki/player:tutorials:install_multimc:windows).
+If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following table below for instructions on how to install Fabric for your launcher.
+
+[INSTALLING FABRIC TUTORIAL COMING SOON...]()
+
+## Installing Figura
 
 As of right now, the rewrite of Figura is unavailable on CurseForge and Modrinth, meaning that you will have to download it from the [Discord](https://discord.gg/ekHGHcH8Af). Go to the [#🎇丨releases](https://discord.com/channels/805969743466332191/959863825581101116) channel and download the latest prerelease.
 
@@ -24,21 +28,20 @@ Before continuing, please make sure that your file extensions are turned on. Fil
 | Explorer (Windows 10) | Click "View" in Explorer's ribbon and then check the box "File name extensions" ![Click "View" in Explorer's ribbon and then check the box "Show File Extensions"](https://cdn.discordapp.com/attachments/808155531389698079/866441704693563413/100190d1473193093-hide-show-file-name-extensions-windows-10-a-file_name_extensions-file_explorer.png?size=4096)
 | Explorer (Windows 11) | Click "View" in the top bar, navigate to "Show" in the context menu, and check "File Name Extensions" ![Click "View" in the top bar, navigate to "Show" in the context menu, and check "File Name Extensions"](https://cdn.discordapp.com/attachments/808155531389698079/890560150518259722/unknown.png?size=4096)
 
-Go into this folder and create a new text file. Rename it to `avatar.json` and make sure that there is no `.txt` file extension. This file can be completely empty but can contain metadata for name, author, mark color, Figura version, and script order. If you would like to include this metadata, copy the code below and paste it into your `avatar.json`.
+Go into this folder and create a new text file. Rename it to `avatar.json` and make sure that there is no `.txt` file extension. This file can be completely empty but can contain metadata for name, author, mark color, and version. If you would like to include this metadata, copy the code below and paste it into your `avatar.json`.
 
 ```json
 {
 	"name":"Name of Avatar",
 	"authors":["Your Name"],
 	"color":"#123456",
-	"version":"0.1.0",
-	"autoScripts":["ScriptName"]
+    "version":"pre-6"
 }
 ```
 
 Name and authors will show up in the Figura menu, color will change the color of your mark, and version doesn't do anything as of this page's creation.
 
-Now, check your Figura menu by entering a world or server, pausing the game, and clicking the Figura icon next to the "Open to LAN" button as shown below.
+Now, check your Figura menu by entering a world or server, pausing the game, and clicking the ![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/buttons/panel.png?raw=true) Figura icon next to the "Open to LAN" button as shown below.
 
 ![A picture of a cursor hovering over the Figura menu's button in Minecraft.](https://u.cubeupload.com/Letters_7/Screenshotfrom202207.png)
 
