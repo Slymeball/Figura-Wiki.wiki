@@ -11,7 +11,7 @@ Shows a list of all selectable avatars and allows you to select an avatar from t
 Folders and the avatars inside are also shown in the listing, allowing for sorting your avatars into groups.
 
 ## Yellow - Preview
-Shows the currently selected or uploaded avatar. You can rotate the camera by left clicking and pan the camera by right clicking. You can also full screen the preview with the ![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/icons/expand.png?raw=true) expand button.
+Shows the currently selected or uploaded avatar. You can rotate the camera by left clicking and pan the camera by right clicking. You can also full screen the preview with the ![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/icons/expand.png?raw=true) expand button. Middle clicking resets the pan and rotation of the preview.
 
 ## Green - Status
 Shows indicators for avatar size, texture, script, and backend. Hovering over these indicators will give you more information.
