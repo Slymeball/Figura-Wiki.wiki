@@ -7,10 +7,7 @@
 
 ### Where can I download Figura?
 
-As of the last update of this page, the rewrite of Figura is only available through the [Discord server](https://discord.gg/ekHGHcH8Af) and [GitHub Releases](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases).
-
-- Discord: Go to the releases channel and download the latest Figura release.
-- Github: Check under the Assets tab in the latest release and click on the JAR for your Minecraft version.
+Turns out, it's been on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/figura/files/all) and [Modrinth](https://modrinth.com/mod/figura/versions) the whole time. Youn can also find it in the [Discord server](https://discord.gg/ekHGHcH8Af) and [GitHub Releases](https://github.com/Kingdom-of-The-Moon/FiguraRewriteRewrite/releases).
 
 ### Where can I find avatars to download and use?
 
