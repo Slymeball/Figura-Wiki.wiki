@@ -37,12 +37,12 @@ Allows you to copy the name or UUID of a player, refresh, or change their trust.
 - Tick Instructions [int] is how many lines of code can be executed on an entity tick.
 - World Render Instructions [int] is how many lines of code can be executed on a world render (each frame the world is rendered).
 - Render Instructions [int] is how many lines of code can be executed on an entity render (each frame the entity is rendered).
-- Max Complexity [int] is how many verticies can each avatar render.
-- Max Particles [int] is how many particles can be played each tick.
-- Max Sounds [int] is how many particles can be played each tick.
+- Max Complexity [int] is how many faces can be displayed.
+- Max Particles [int] is how many particles can be played each second.
+- Max Sounds [int] is how many particles can be played each second.
 - Avatar Sounds Volume [int] controls how loud sounds scripted into the avatar can be.
-- Animation Complexity [int] is how complex an animation can be based on a specific criteria.
-- Max Texture Size [int] is how large an avatar's textures can be.
+- Animation Complexity [int] is how many animation channels can be loaded at once. Not played, *loaded*.
+- Max Texture Size [int] is how large textures generated with the Texture API can be.
 - Vanilla Model Change [bool] allows avatars to modify the vanilla model.
 - Nameplate Change [bool] allows scripts to alter the nameplates of players.
 - Render Offscreen [bool] allows avatars to render offscreen.
