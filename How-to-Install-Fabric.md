@@ -7,7 +7,7 @@
 - [ATLauncher](#atlauncher)
 - [CurseForge](#curseforge)
 
-## Minecraft Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://minecraft.net/en-us/download)
+## Minecraft Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://minecraft.net/en-us/download)
 
 The first step to installing Fabric for the Minecraft Launcher is to download the Installer executable/java archive. To do so, go to <https://fabricmc.net/use/installer> and click on the big blue button that says "Download Installer."
 
@@ -25,7 +25,7 @@ If it is not there, make a new profile with the version set to the new Fabric ve
 
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-mcol-new.png?raw=true)
 
-## MultiMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://multimc.org/#Download)
+## MultiMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://multimc.org/#Download)
 
 First, click "Add Instance" in the top-left corner.
 
@@ -47,7 +47,7 @@ Make sure that the Fabric version you want is selected and click "OK."
 
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-mmc-version.png?raw=true)
 
-## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://prismlauncher.org/downloads) / PolyMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/no_download.png?raw=true)]](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)
+## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://prismlauncher.org/downloads) / PolyMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/no_download.png?raw=true)]](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)
 
 > :information_source: **Information**  
 > Both Prism Launcher and PolyMC are forks of MultiMC, so the process and look may be similar. For this tutorial, I'm using Prism Launcher.
@@ -65,7 +65,7 @@ After that, just select "Fabric" under Mod Loader, select the version you want, 
 
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-prism-create.png?raw=true)
 
-## GDLauncher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://gdevs.io/#downloadContainer)
+## GDLauncher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://gdevs.io/#downloadContainer)
 
 First, select the plus icon in the bottom-left of the window.
 
@@ -77,16 +77,16 @@ Then, click the "Select a version" dropdown and select Fabric > Releases > \[YOU
 
 After that, click the arrow icon in the bottom right of the modal, name your instance, click the arrow icon one more time, and let your instance download.
 
-## ATLauncher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://atlauncher.com/downloads)
+## ATLauncher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://atlauncher.com/downloads)
 
 First, select the "Vanilla Pack" tab.
 
-![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric/fabric-at-start.png?raw=true)
+![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-at-start.png?raw=true)
 
 After that, select Fabric under the "Loader?" option and create an instance.
 
-![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric/fabric-at-new.png?raw=true)
+![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-at-new.png?raw=true)
 
-## CurseForge [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/icons/download.png?raw=true)]](https://download.curseforge.com/)
+## CurseForge [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://download.curseforge.com/)
 
 Unfortunately, the Linux version of CurseForge does not support Minecraft mods.
