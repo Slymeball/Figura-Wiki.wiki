@@ -5,9 +5,9 @@
 
 ## Installing Fabric Mod Loader
 
-If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following table below for instructions on how to install Fabric for your launcher.
+If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following page for more information.
 
-[INSTALLING FABRIC TUTORIAL COMING SOON...]()
+[How to Install Fabric](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric)
 
 ## Installing Figura
 
@@ -15,7 +15,7 @@ As of right now, the rewrite of Figura is unavailable on CurseForge and Modrinth
 
 Figura requires the presence of [the Fabric API](https://modrinth.com/mod/fabric-api) to launch. If it is not installed, Fabric will display a warning and not launch the game.
 
-Now that you have both Figura and Fabric API, drag them both into your mods folder. If you're using the default Minecraft Launcher, this will be located at `%appdata%\.minecraft\mods` on Windows, `~/Library/Application Support/minecraft/mods` on MacOS, and `~/.minecraft/mods` on Linux-based operating systems. If you're using MultiMC or PolyMC, you can just open your instance's configuration interface (the "Edit Instance" button), navigate to "Mods", and drag both mods into the interface.
+Now that you have both Figura and Fabric API, drag them both into your mods folder. If you're using the default Minecraft Launcher, this will be located at `%appdata%\.minecraft\mods` on Windows, `~/Library/Application Support/minecraft/mods` on MacOS, and `~/.minecraft/mods` on Linux-based operating systems. If you're using MultiMC or MultiMC forks, you can just open your instance's configuration interface (the "Edit Instance" button), navigate to "Mods", and drag both mods into the interface.
 
 ## Creating an Avatar
 
@@ -32,12 +32,37 @@ Go into this folder and create a new text file. Rename it to `avatar.json` and m
 
 ```json
 {
-	"name":"Name of Avatar",
-	"authors":["Your Name"],
-	"color":"#123456",
-    "version":"pre-6"
+	"name": "Fran",
+  	"authors": [
+    	"Fran",
+    	"Someone else"
+  	],
+  	"color": "#ff72ad",
+  	"version": "0.1.0-rc.10",
+  	"autoScripts": [
+   	 "scripts.main"
+	],
+  	"autoAnims": [
+    	"fran.idle"
+  	],
+  	"customizations": {
+    	"accessories.Head": {
+      		"moveTo": "fran.Head"
+    	},
+		"items.Burger": {
+			"visible": false
+		},
+		"fran.LeftArm": {
+			"parentType": "Head"
+		},
+		"fran.RightArm": {
+			"primaryRenderType": "END_PORTAL",
+			"secondaryRenderType": "GLINT"
+		}
+  	}
 }
 ```
+###### Source provided by Fran, thanks!
 
 Name and authors will show up in the Figura menu, color will change the color of your mark, and version doesn't do anything as of this page's creation.
 
