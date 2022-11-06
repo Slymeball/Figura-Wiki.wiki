@@ -5,7 +5,7 @@
 
 ## Installing Fabric Mod Loader
 
-If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following page for more information.
+If you do not already have a Fabric install available, make sure to get one from <https://fabricmc.net/use>. Please check the following links for more information.
 
 - [Minecraft Launcher](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#minecraft-launcher)
 - [MultiMC](https://github.com/Slymeball/figura-wiki/wiki/How-to-Install-Fabric#multimc)
