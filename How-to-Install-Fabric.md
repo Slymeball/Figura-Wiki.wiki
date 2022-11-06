@@ -2,7 +2,7 @@
 
 - [Minecraft Launcher](#minecraft-launcher)
 - [MultiMC](#multimc)
-- [Prism Launcher / ~~PolyMC~~](#prism-launcher---polymc)
+- [Prism Launcher / ~~PolyMC~~](#prism-launcher---polymc-)
 - [GDLauncher](#gdlauncher)
 - [ATLauncher](#atlauncher)
 - [CurseForge](#curseforge)
