@@ -40,3 +40,6 @@ Displays information about the avatar, including...
 
 ## Pink - Figura Version
 Displays the Figura and Minecraft version the client is running.
+
+## Unpictured - Context Menu
+Allows you to open or copy the path of your avatar.
