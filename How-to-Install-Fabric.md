@@ -2,7 +2,7 @@
 
 - [Minecraft Launcher](#minecraft-launcher)
 - [MultiMC](#multimc)
-- [Prism Launcher / PolyMC](#prism-launcher---polymc)
+- [Prism Launcher / ~~PolyMC~~](#prism-launcher---polymc)
 - [GDLauncher](#gdlauncher)
 - [ATLauncher](#atlauncher)
 - [CurseForge](#curseforge)
@@ -47,7 +47,7 @@ Make sure that the Fabric version you want is selected and click "OK."
 
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-mmc-version.png?raw=true)
 
-## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://prismlauncher.org/downloads) / PolyMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/no_download.png?raw=true)]](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)
+## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://prismlauncher.org/downloads) / ~~PolyMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/no_download.png?raw=true)]](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)~~
 
 > :information_source: **Information**  
 > Both Prism Launcher and PolyMC are forks of MultiMC, so the process and look may be similar. For this tutorial, I'm using Prism Launcher.
