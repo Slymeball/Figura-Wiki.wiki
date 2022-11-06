@@ -2,13 +2,13 @@
 
 The trust menu is where the limits on each avatar is set.
 
-![](https://github.com/Slymeball/figura-wiki/blob/main/images/panel/trust.png?raw=true)
+![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/panel/trust.png?raw=true)
 
 ## Red - Filter Options
 Filters the player list below.
 
-- ![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/figura/hide_nonfigura.png?raw=true) Show/Hide Non-Figura Players
-- ![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/figura/hide_offline.png?raw=true) Show/Hide Offline Players
+- ![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/icons/hide_nonfigura.png?raw=true) Show/Hide Non-Figura Players
+- ![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/icons/hide_offline.png?raw=true) Show/Hide Offline Players
 
 ## Orange - Player List
 From this, you can pick any player online (or offline) and move them up or down the trust list.
@@ -30,7 +30,7 @@ Allows you to copy the name or UUID of a player, refresh, or \<ADD>. Right click
 
 # Permission Menu
 
-![](https://github.com/Slymeball/figura-wiki/blob/main/images/panel/trust-expanded.png?raw=true)
+![](https://github.com/Slymeball/figura-wiki/blob/main/images/figura/panel/trust-expanded.png?raw=true)
 
 - Init Instructions [int] is how many lines of code can be executed when an entity or skull is loaded.
 - World Tick Instructions [int] is how many lines of code can be executed on a world tick.
