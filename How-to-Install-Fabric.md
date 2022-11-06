@@ -89,4 +89,4 @@ After that, select Fabric under the "Loader?" option and create an instance.
 
 ## CurseForge [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://download.curseforge.com/)
 
-Unfortunately, the Linux version of CurseForge does not support Minecraft mods.
+Unfortunately, the Linux version of CurseForge does not support Minecraft mods. Therefore, I cannot create a tutorial without using a VM.
