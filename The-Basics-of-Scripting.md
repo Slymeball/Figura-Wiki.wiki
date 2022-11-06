@@ -42,13 +42,13 @@ a = true -- Boolean (True/False)
 b = 3 -- Integer (Whole Number)
 c = 27.63 -- Float (Fractioned Number)
 d = "Hello, World!" -- String (Text)
-e = {true,10,"idhr CV 3ic6ebenz;#83;£8;#?"} -- Array (Unorganized List)
+e = {true,10,"idhr CV 3ic6ebenz;#83;£8;#?"} -- Array (Numbered List)
 
 f = {
     [1] = false,
     [true] = "Cheeseburger",
     ["foo"] = 7
-} -- Object (Organized List)
+} -- Object (Keyed List)
 ```
 
 ```lua
@@ -128,6 +128,6 @@ increaseNumber(13)
 
 That's it for the basics! I hope you learned something useful from that.
 
-###### Big thanks to GrandpaScout for noticing some flaws and then being an asshole about it. Very helpful, next time please DM me.
+###### Big thanks to GrandpaScout for noticing some flaws and then immediately going to general. Very helpful, next time please DM me.
 
 > [⏮️ Adding a Model](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model) // ~~Last in Series~~
