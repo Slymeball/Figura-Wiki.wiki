@@ -21,6 +21,69 @@ A better way of finding Figura avatars is coming soon to the rewrite. This invol
 
 Figura ***does not*** support Optifine due to its closed-source nature and overall uncompatable rendering engine. Instead, [try some alternatives](https://lambdaurora.dev/optifine_alternatives/).
 
+## File System Questions
+
+### What is the file system? How do I use it?
+
+The Figura file system is the way avatars are sorted in Figura. To access the avatars folder, go to your `.minecraft` folder and navigate to `./figura/avatars`. A quick shortcut to this folder is in the Figura wardrobe, just click the ![](https://github.com/Slymeball/Figura-Wiki/blob/main/images/figura/icons/folder.png?raw=true) **Avatar Folder** button.
+
+Avatar folders have a specific format to follow. Check below for info.
+
+```
+┘ 	┐ 	┌ 	└ 	┤ 	┴ 	┬ 	├ 	─ 	│ 	┼
+
+└ ./figura/avatars
+    └ AvatarName *`
+        ├ avatar.json
+        ├ model.bbmodel *^`
+        ├ script.lua *^`
+        └ sound.ogg *^`
+
+* = Can be named anything, just make sure the file type stays the same.
+^ = Is not required for an avatar to load.
+` = Can be placed in subfolders.
+```
+
+Subfolders with names starting with `.` will not be loaded by Figura.
+
+### What is an `avatar.json` and how do I make one?
+
+An `avatar.json` file is required for Figura to recognise an avatar and holds metadata about the avatar. This includes...
+
+- `name` [string] - The name of the avatar, shown in the wardrobe list, avatar information, and logs.
+- `author`/`authors` [string/array] - The author(s) of the avatar, shown in avatar information.
+- `version` [string] - The version of Figura an avatar was made to interact with. This shows as a badge when a player tries to view an avatar not on the same version as them.
+- `color` [string] - The accent color used in the avatar's badge and avatar information.
+- `autoScripts` [array] - A list of all scripts that should be run in what order. If this field is specified, all scripts not inside this array or not required will not be executed.
+- `customizations` [object] - A table of model parts with modifications to apply to each. This section is quite complex, so please check the following example.
+
+#### `avatar.json` Example
+
+```json
+{
+    "name": "Example Avatar",
+    "authors": ["Author1", "Author2"],
+    "version": "0.1.0_rc-10",
+    "color": "#123456",
+    "autoScripts": ["script1", "script2"],
+    "customizations": {
+        "model.part": {
+            "visible": false,
+            "moveTo": "model.bone",
+            "parentType": "Head",
+            "primaryRenderType": "GLINT",
+            "secondaryRenderType": "END_PORTAL"
+        }
+    }
+}
+```
+
+#### Depreciated Tags
+
+These tags have been removed from Figura for one reason or another.
+
+- `pride` [string] - This tag used to change the badge's texture to a pride flag, but was removed in favor of a more backend-centered system.
+
 ## Modeling Questions
 
 <!-- todo: get toast's help with this, he seems like the kind of person who knows about modeling -->
