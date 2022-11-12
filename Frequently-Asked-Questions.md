@@ -90,7 +90,7 @@ These tags have been removed from Figura for one reason or another.
 
 Although you cannot make your avatar use the [Glowing effect](https://minecraft.fandom.com/wiki/Glowing) using Figura, you *can* give it an emission texture.
 
-There are two ways to give an avatar an emission texture. You can either set the name of a texture to `%texturename%_e` where `%texturename%` is the name of a non-emissive texture or you can right click on a texture, enter the "Render Mode" menu, and set the type to Emissive.
+To make an emissive texture, set the name of a texture to `%texturename%_e` where `%texturename%` is the name of a non-emissive texture. After that, erase parts of the texture that you do not want to glow.
 
 ## Scripting Questions
 
@@ -117,7 +117,7 @@ vanilla_model.HELD_ITEMS:setVisible(false) -- Held Items
 
 If you would like even more control, check the list of vanilla model objects by typing `/figura run printTable(vanilla_model)` into Minecraft. This way, you can see every cube and part that makes up the default model and you can insert it into your script.
 
-### Where can I find official documentation for Figura's scripting?
+### Where can I find documentation for Figura's scripting?
 
 Figura actually provides a documentation command in-game! Just type `/figura docs` and let auto-completion help you find your code inquiries.
 
