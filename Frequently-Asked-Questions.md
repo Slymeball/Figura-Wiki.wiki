@@ -30,8 +30,6 @@ The Figura file system is the way avatars are sorted in Figura. To access the av
 Avatar folders have a specific format to follow. Check below for info.
 
 ```
-┘ 	┐ 	┌ 	└ 	┤ 	┴ 	┬ 	├ 	─ 	│ 	┼
-
 └ ./figura/avatars
     └ AvatarName *`
         ├ avatar.json
