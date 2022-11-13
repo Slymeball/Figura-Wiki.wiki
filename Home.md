@@ -5,8 +5,6 @@ This wiki details the ins and outs of the [Figura Rewrite](https://github.com/Ki
 
 > :warning: **Notice!**  
 > This wiki is not affiliated with Moonlight nor the developers behind it. I am just a community member who noticed the lack of a wiki and made one.
->
-> ###### That being said, the closest I'll ever get to being official was corrections issued by [Fran](https://github.com/Francy-chan).
 
 This wiki is constantly updated, so please contact me if there is an issue concerning the wiki through my DMs (@Slyme#2894 on Discord, @Slyme on Revolt) or the [issues page](https://github.com/Slymeball/Figura-Wiki/issues).
 
