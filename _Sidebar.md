@@ -13,8 +13,8 @@
 
 # The Figura Panel
 
-- [Your Profile [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
-- [Avatar Browser [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
+- [Your Profile [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Feature-Coming-Soon)
+- [Avatar Browser [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Feature-Coming-Soon)
 - [The Wardrobe](https://github.com/Slymeball/figura-wiki/wiki/The-Wardrobe)
 - [Trust Menu](https://github.com/Slymeball/figura-wiki/wiki/Trust-Menu)
 - [Settings](https://github.com/Slymeball/figura-wiki/wiki/Settings)
