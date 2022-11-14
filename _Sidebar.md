@@ -11,10 +11,14 @@
 - [Adding a Model](https://github.com/Slymeball/figura-wiki/wiki/Adding-a-Model)
 - [The Basics of Scripting](https://github.com/Slymeball/figura-wiki/wiki/The-Basics-of-Scripting)
 
+# Scripting Tutorials
+
+- [Modifying the Nameplates](https://github.com/Slymeball/Figura-Wiki/wiki/Modifying-the-Nameplates)
+
 # The Figura Panel
 
-- [Your Profile [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Feature-Coming-Soon)
-- [Avatar Browser [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Feature-Coming-Soon)
+- [Your Profile [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
+- [Avatar Browser [COMING SOON]](https://github.com/Slymeball/figura-wiki/wiki/Coming-Soon)
 - [The Wardrobe](https://github.com/Slymeball/figura-wiki/wiki/The-Wardrobe)
 - [Trust Menu](https://github.com/Slymeball/figura-wiki/wiki/Trust-Menu)
 - [Settings](https://github.com/Slymeball/figura-wiki/wiki/Settings)
