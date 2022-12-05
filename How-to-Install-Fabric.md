@@ -2,7 +2,7 @@
 
 - [Minecraft Launcher](#minecraft-launcher-)
 - [MultiMC](#multimc-)
-- [Prism Launcher / ~~PolyMC~~](#prism-launcher---polymc-)
+- [Prism Launcher](#prism-launcher-)
 - [GDLauncher](#gdlauncher-)
 - [ATLauncher](#atlauncher-)
 - [CurseForge](#curseforge-)
@@ -47,15 +47,7 @@ Make sure that the Fabric version you want is selected and click "OK."
 
 ![](https://github.com/Slymeball/figura-wiki/blob/main/images/fabric/fabric-mmc-version.png?raw=true)
 
-## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://prismlauncher.org/downloads) / ~~PolyMC [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/no_download.png?raw=true)]](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)~~
-
-> :information_source: **Information**  
-> Both Prism Launcher and PolyMC are forks of MultiMC, so the process and look may be similar. For this tutorial, I'm using Prism Launcher.
-
-> :warning: **Warning**  
-> PolyMC has been taken over by the project leader in an effort to "[reclaim polymc from the leftoids](https://github.com/PolyMC/PolyMC/commit/ccf282593dcdbe189c99b81b8bc90cb203aed3ee)." It is recommended to not use PolyMC and instead use other launchers.
-> 
-> [Learn more...](https://gist.github.com/Slymeball/2e10768c06278d5a24c450d0b4df83f9)
+## Prism Launcher [[![](https://github.com/Slymeball/figura-wiki/blob/main/images/icons/download.png?raw=true)]](https://prismlauncher.org/downloads)
 
 Just like MultiMC, the first step in getting a Fabric Instance is creating a new instance with the "Add Instance" button in the top-left corner.
 
