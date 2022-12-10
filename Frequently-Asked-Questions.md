@@ -11,9 +11,7 @@ Turns out, it's been on [Curseforge](https://www.curseforge.com/minecraft/mc-mod
 
 ### Where can I find avatars to download and use?
 
-To find pre-release specific avatars, you can click on the [#:test_tube:丨rewrite-avatars](https://discord.com/channels/805969743466332191/976527692549726258) channel in the [Discord server](https://discord.gg/ekHGHcH8Af) and browse the avatars shown in there.
-
-Some creators would like for their creations to be visible but not downloadable. For instance, it may be a commission work and the commissioner wishes for their product to be private, or the avatar may be of an OC which the creator would not like to share the download of. This is okay and allowed. Try looking for one that supplies a ZIP file with the showcase.
+To find full avatars, go to [#🎭丨avatar-showcase](https://discord.com/channels/805969743466332191/1047522975513063524) in the [Discord server](https://discord.gg/ekHGHcH8Af) and select the (![](https://github.com/Slymeball/figura-wiki/raw/main/images/figura/icons/upload.png?raw=true) download available) tag. Likewise, avatar parts (models, scripts, etc) can be found in [#📦丨assets-browser](https://discord.com/channels/805969743466332191/1049326144480104539). For avatars and scripts posted in the older channel-based system, you'll need to get the [Depreciated Access](https://discord.com/channels/805969743466332191/956623772352389120/970334572124450816) role from [#📖丨roles](https://discord.com/channels/805969743466332191/956623772352389120).
 
 A better way of finding Figura avatars is coming soon to the rewrite. This involves an avatar browser that can be accessed in-game.
 
