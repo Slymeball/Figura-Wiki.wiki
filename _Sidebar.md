@@ -1,3 +1,6 @@
+> ⚠️ **Warning**  
+> Please use the [GH Sites](https://www.slyme.cf/Figura-Wiki) version instead of this wiki.
+
 # Figura Wiki + FAQ
 
 - [Home](https://github.com/Slymeball/figura-wiki/wiki)
