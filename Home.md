@@ -1,5 +1,5 @@
 > ⚠️ **Warning**  
-> The GitHub wiki has been deprecated in favor of the [GitHub Site version](https://www.slyme.cf/Figura-Wiki), so please link to it instead. Everything *should* be the same functionally. If you spot any issues, do not hesitate to contact me via issues or DMs.
+> The GitHub wiki has been deprecated in favor of the [GitHub Site version](https://slymeball.github.io/Figura-Wiki), so please link to it instead. Everything *should* be the same functionally. If you spot any issues, do not hesitate to contact me via issues or DMs.
 
 <p align="center"><img width="50%" src="https://github.com/Slymeball/Figura-Wiki/blob/main/images/logo.png?raw=true"></p>
 <h2 align="center">Welcome!</h2>
