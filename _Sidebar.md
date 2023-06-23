@@ -1,5 +1,5 @@
 > ⚠️ **Warning**  
-> Please use the [GH Sites](https://www.slyme.cf/Figura-Wiki) version instead of this wiki.
+> Please use the [GH Sites](https://slymeball.github.io/Figura-Wiki) version instead of this wiki.
 
 # Figura Wiki + FAQ
 
